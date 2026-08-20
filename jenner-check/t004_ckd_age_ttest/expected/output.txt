@@ -1,0 +1,104 @@
+                         The TTEST Procedure                          
+                            Variable:  age                            
+
+urban              N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+0                 10   45.1000   13.9797    4.4208   26.0000   65.0000
+1                 10   49.1000   11.8832    3.7578   32.0000   66.0000
+Diff (1-2)             -4.0000                                        
+
+urban       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+0                 35.0995   45.1000        55.1005            9.6158   13.9797           25.5216
+1                 40.5993   49.1000        57.6007            8.1737   11.8832           21.6941
+Diff (1-2)       -16.1898   -4.0000         8.1898            9.8032   12.9739           19.1861
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -0.69    0.4994
+Satterthwaite  Unequal        17.5     -0.69    0.4996
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.38    0.6361
+
+                         The TTEST Procedure                          
+                            Variable:  edu                            
+
+urban              N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+0                 10   10.5000    5.0827    1.6073    0.0000   16.0000
+1                 10    8.2000    5.2662    1.6653    0.0000   16.0000
+Diff (1-2)              2.3000                                        
+
+urban       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+0                  6.8641   10.5000        14.1359            3.4960    5.0827            9.2789
+1                  4.4328    8.2000        11.9672            3.6223    5.2662            9.6141
+Diff (1-2)        -2.5625    2.3000         7.1625            3.9105    5.1753            7.6533
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18      0.99    0.3335
+Satterthwaite  Unequal        18.0      0.99    0.3335
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.07    0.9175
+
+                         The TTEST Procedure                          
+                          Variable:  bmi_new                          
+
+urban              N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+0                 10   24.7483    3.1234    0.9877   20.8117   29.4023
+1                 10   25.7507    3.1185    0.9862   21.9076   31.1419
+Diff (1-2)             -1.0024                                        
+
+urban       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+0                 22.5139   24.7483        26.9826            2.1484    3.1234            5.7021
+1                 23.5198   25.7507        27.9815            2.1450    3.1185            5.6932
+Diff (1-2)        -3.9347   -1.0024         1.9299            2.3582    3.1210            4.6153
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -0.72    0.4819
+Satterthwaite  Unequal        18.0     -0.72    0.4819
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.00    0.9964
+
+                         The TTEST Procedure                          
+                         Variable:  waist_new                         
+
+urban              N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+0                 10   81.9000   13.2115    4.1779   67.0000   98.0000
+1                 10   85.6000   14.5846    4.6121   69.0000  110.0000
+Diff (1-2)             -3.7000                                        
+
+urban       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+0                 72.4490   81.9000        91.3510            9.0874   13.2115           24.1191
+1                 75.1668   85.6000        96.0332           10.0318   14.5846           26.6258
+Diff (1-2)       -16.7740   -3.7000         9.3740           10.5144   13.9150           20.5779
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -0.59    0.5595
+Satterthwaite  Unequal        17.8     -0.59    0.5596
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.22    0.7731
+

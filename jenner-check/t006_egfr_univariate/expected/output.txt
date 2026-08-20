@@ -1,0 +1,168 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  eGFR
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       66.000000    Sum Observations         1320.000000
+Std Deviation              24.331050    Variance                  592.000000
+Skewness                   -0.161286    Kurtosis                   -1.503622
+Uncorrected SS          98368.000000    Corrected SS            11248.000000
+Coeff Variation            36.865227    Std Error Mean              5.440588
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      66.000000  Std Deviation   24.331050
+Median    66.000000  Variance       592.000000
+Mode              .  Range           73.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      25.000000
+1%          25.000000
+5%          27.500000
+10%         34.000000
+25% Q1      44.500000
+50% Median  66.000000
+75% Q3      89.000000
+90%         95.500000
+95%         97.000000
+99%         98.000000
+100% Max    98.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+25.000000        13  90.000000        16
+30.000000         9  92.000000         8
+38.000000         5  95.000000         6
+42.000000        17  96.000000        14
+44.000000        19  98.000000        20
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.13104    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  age_new
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       47.100000    Sum Observations          942.000000
+Std Deviation              12.793502    Variance                  163.673684
+Skewness                   -0.197588    Kurtosis                   -1.232087
+Uncorrected SS          47478.000000    Corrected SS             3109.800000
+Coeff Variation            27.162424    Std Error Mean              2.860714
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      47.100000  Std Deviation   12.793502
+Median    49.000000  Variance       163.673684
+Mode              .  Range           40.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      26.000000
+1%          26.000000
+5%          27.000000
+10%         29.000000
+25% Q1      35.500000
+50% Median  49.000000
+75% Q3      57.000000
+90%         63.500000
+95%         65.500000
+99%         66.000000
+100% Max    66.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+26.000000        16  58.000000         7
+28.000000        20  61.000000        19
+30.000000         8  62.000000         2
+32.000000        14  65.000000         5
+34.000000        18  66.000000        13
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  16.46442    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  bmi_new
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       25.249465    Sum Observations          504.989307
+Std Deviation               3.080931    Variance                    9.492139
+Skewness                    0.286115    Kurtosis                   -1.016215
+Uncorrected SS          12931.060631    Corrected SS              180.350633
+Coeff Variation            12.201967    Std Error Mean              0.688917
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      25.249465  Std Deviation   3.080931
+Median    25.026618  Variance        9.492139
+Mode              .  Range          10.330214
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      20.811655
+1%          20.811655
+5%          21.089588
+10%         21.598737
+25% Q1      22.169938
+50% Median  25.026618
+75% Q3      27.532535
+90%         29.402597
+95%         30.272394
+99%         31.141869
+100% Max    31.141869
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+20.811655         6  27.755102         7
+21.367521        20  29.036738        13
+21.829952         8  29.402273        19
+21.907582        14  29.402920        17
+22.031726         2  31.141869         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  36.65094    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-20T10:00:00Z",
+  "_captured_run_id": "r_469059cf110c41f19e3e3bdf03255f38",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote survey_person (20 rows, 47 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
