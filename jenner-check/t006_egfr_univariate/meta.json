@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_egfr_univariate",
+  "source_file": "kidney_20220126.sas",
+  "source_blob_sha": "b899707787542f68f8a71e3075ab3399000a7d33",
+  "source_commit": "ca43fd120ade2180515e473def8615cd22afa8f5",
+  "notes": "Distributional summary (PROC UNIVARIATE) of eGFR, age and BMI in the full survey_person cohort before the urban/rural split (lines 2061-2069). Same inline-DATALINES substitution as t001; dropped the source's 'plot'/ods graphics options to keep the listing text-only."
+}

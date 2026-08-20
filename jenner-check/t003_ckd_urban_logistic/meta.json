@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ckd_urban_logistic",
+  "source_file": "kidney_20220126.sas",
+  "source_blob_sha": "b899707787542f68f8a71e3075ab3399000a7d33",
+  "source_commit": "ca43fd120ade2180515e473def8615cd22afa8f5",
+  "notes": "Table 3 unadjusted logistic regression of CKD on urban/rural residence (lines 1368-1371). Same inline-DATALINES substitution as t001."
+}

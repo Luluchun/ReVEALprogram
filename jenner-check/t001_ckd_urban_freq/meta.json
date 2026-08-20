@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ckd_urban_freq",
+  "source_file": "kidney_20220126.sas",
+  "source_blob_sha": "b899707787542f68f8a71e3075ab3399000a7d33",
+  "source_commit": "ca43fd120ade2180515e473def8615cd22afa8f5",
+  "notes": "Table 1 urban/rural chi-square comparison of CKD risk-factor prevalence (lines 232-238). The original PROC IMPORT read a hardcoded local D:\\Dropbox path; autoexec.sas replaces it with an inline DATALINES step supplying 20 synthetic rows matching the survey.csv column shape, since this bundle runner never uploads sibling data files. All derivation logic in autoexec.sas (lines 14-209) is verbatim."
+}

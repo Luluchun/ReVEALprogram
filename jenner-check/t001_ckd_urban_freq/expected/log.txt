@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote data (20 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data_correct
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+
+NOTE: Read 20 rows from data.
+NOTE: Wrote data_correct (20 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=data_correct
+
+NOTE: Read 20 rows from data_correct.
+NOTE: Wrote data_correct (20 rows, 46 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA survey_person
+
+
+NOTE: Read 20 rows from data_correct.
+NOTE: Wrote survey_person (20 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA survey_person_cut
+
+
+NOTE: Read 20 rows from survey_person.
+NOTE: Wrote survey_person_cut (20 rows, 86 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
